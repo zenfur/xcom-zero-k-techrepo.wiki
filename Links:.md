@@ -1,19 +1,19 @@
 # Lua Callins:
-https://springrts.com/wiki/Lua:Callins
-https://springrts.com/wiki/LuaCallinReturn
+* https://springrts.com/wiki/Lua:Callins
+* https://springrts.com/wiki/LuaCallinReturn
 
 # LuaSynced and unsynced
-https://springrts.com/wiki/Lua_UnsyncedRead
-https://springrts.com/wiki/Lua_SyncedRead
-https://springrts.com/wiki/Lua_SyncedCtrl
+* https://springrts.com/wiki/Lua_UnsyncedRead
+* https://springrts.com/wiki/Lua_SyncedRead
+* https://springrts.com/wiki/Lua_SyncedCtrl
 
 # Unit and Weapon Defs:
-https://springrts.com/wiki/Lua_UnitDefs
-https://springrts.com/wiki/Lua_WeaponDefs
+* https://springrts.com/wiki/Lua_UnitDefs
+* https://springrts.com/wiki/Lua_WeaponDefs
 
 # Command handling and values:
-https://springrts.com/wiki/Lua_CMDs
-https://github.com/ZeroK-RTS/Zero-K/blob/master/LuaRules/Configs/customcmds.h.lua
+* https://springrts.com/wiki/Lua_CMDs
+* https://github.com/ZeroK-RTS/Zero-K/blob/master/LuaRules/Configs/customcmds.h.lua
 
 # Unit information:
-https://github.com/ZeroK-RTS/Zero-K/tree/master/units
+* https://github.com/ZeroK-RTS/Zero-K/tree/master/units
