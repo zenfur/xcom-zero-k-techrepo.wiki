@@ -19,6 +19,7 @@ Helpful documentation links for writing Zero-k widgets:
 * https://springrts.com/wiki/Lua_CMDs
 * https://springrts.com/phpbb/viewtopic.php?t=12020
 * https://github.com/ZeroK-RTS/Zero-K/blob/master/LuaRules/Configs/customcmds.h.lua
+* https://github.com/ZeroK-RTS/Zero-K/blob/master/LuaUI/Configs/customCmdTypes.lua
 
 # Unit information:
 * https://github.com/ZeroK-RTS/Zero-K/tree/master/units
