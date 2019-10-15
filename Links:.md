@@ -13,6 +13,7 @@
 
 # Command handling and values:
 * https://springrts.com/wiki/Lua_CMDs
+* https://springrts.com/phpbb/viewtopic.php?t=12020
 * https://github.com/ZeroK-RTS/Zero-K/blob/master/LuaRules/Configs/customcmds.h.lua
 
 # Unit information:
