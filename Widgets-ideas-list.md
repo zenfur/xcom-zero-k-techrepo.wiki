@@ -6,12 +6,11 @@
 - auto terraform orders high priority, auto predict delay/path for burrying units with buildpower
 - caretaker/funnelweb agressive burry command
 - squad formations management - ability to remember and issue units structure with circle guard command 
-+- single shot order - useful for bertha barrage queuing - simply attack order which expires when you make sure it had enough time to shoot
++-single shot order - useful for bertha barrage queuing - simply attack order which expires when you make sure it had enough time to shoot
 - scout command - same as fight command but avoid getting in range of anything that can fight back - smart ai for cloaked enables auto spying as with gremlin. 
 - minefield; flea vision fleet - draw map on separate layout where you want to keep constant flea vision; - no longer attractive with large decloak area
 - repell - simulate applying virtual charge for units group to make them repelling - respecting relative distance between them and keep them spread out; useful for example to always keep your suicide bombs away from other unit - spread bombs orders
-
-+ kodachi set target in the direction of enemy
++kodachi set target in the direction of enemy
 
 ## Unit Smart AI
 
@@ -26,8 +25,8 @@
 +- sumo/newton smart ai for maximizing enemies' velocity/ jump usage
 
 ### BOMBS
-+- stealth bomb ai - rush forward when about to be decloaked for ticks, roaches
-+ puppies smart ai - using invulnerable hops as fight strategy to close distance
++-stealth bomb ai - rush forward when about to be decloaked for ticks, roaches
++puppies smart ai - using invulnerable hops as fight strategy to close distance
 
 - ultimatum feet targeting - ultra dmg
 + solar panels hivemind - when damaged it does not only close but signals neighboring solars to close
@@ -40,8 +39,8 @@
 - flea harrasment
 - safe retreat - builds up danger heat map for ground defense and air to let retreating units and transports navigate safely - smart auto-flee with danger-zone mapping
 +- artilery auto priority assistant - averaging radar dots to find stationary targets, estimate death, prioritize buildings with special order, turn off chase for artilery
-+ auto shooting shields for statics?
-+ auto-parachute for launched jump units - try to reach nearest parachute recall point by jumping in its direction when it's closest to it at its trajectory - for speedmetal pyro and jack raining
++auto shooting shields for statics?
++auto-parachute for launched jump units - try to reach nearest parachute recall point by jumping in its direction when it's closest to it at its trajectory - for speedmetal pyro and jack raining
 
 ### + ECONOMY
 - auto grid-connector akin to area mexer
