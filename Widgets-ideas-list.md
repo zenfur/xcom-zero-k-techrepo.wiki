@@ -10,6 +10,7 @@
 - scout command - same as fight command but avoid getting in range of anything that can fight back - smart ai for cloaked enables auto spying as with gremlin. 
 - minefield; flea vision fleet - draw map on separate layout where you want to keep constant flea vision; - no longer attractive with large decloak area
 - repell - simulate applying virtual charge for units group to make them repelling - respecting relative distance between them and keep them spread out; useful for example to always keep your suicide bombs away from other unit - spread bombs orders
+
 + kodachi set target in the direction of enemy
 
 ## Unit Smart AI
