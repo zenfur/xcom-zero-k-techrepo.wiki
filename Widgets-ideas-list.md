@@ -12,6 +12,9 @@
 - repell - simulate applying virtual charge for units group to make them repelling - respecting relative distance between them and keep them spread out; useful for example to always keep your suicide bombs away from other unit - spread bombs orders
 +kodachi set target in the direction of enemy
 
+- remember guard orders and after command return to last issued guard order/ shift makes to queue it
+- areamex for blastwings
+
 ## Unit Smart AI
 
 ### FLEA
